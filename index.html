@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Sipariş</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      width: 100%;
+      max-width: 600px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, select, textarea, button {
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #27ae60;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #219150;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Online Sipariş Formu</h1>
+    <form action="#" method="post">
+      <label for="name">Ad Soyad:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="phone">Telefon:</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="address">Adres:</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+
+      <label for="order">Siparişiniz:</label>
+      <select id="order" name="order" required>
+        <option value="">Seçiniz</option>
+        <option value="burger">Burger</option>
+        <option value="sandvic">Sandviç</option>
+        <option value="pizza">Pizza</option>
+        <option value="icecek">İçecek</option>
+      </select>
+
+      <label for="note">Notunuz:</label>
+      <textarea id="note" name="note" rows="3"></textarea>
+
+      <button type="submit">Siparişi Gönder</button>
+    </form>
+  </div>
+</body>
+</html>i
